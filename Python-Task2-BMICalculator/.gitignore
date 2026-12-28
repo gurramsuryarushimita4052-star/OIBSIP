@@ -1,0 +1,13 @@
+@'
+__pycache__/
+*.pyc
+.venv/
+venv/
+bmi_records.db
+*.sqlite
+*.sqlite3
+BMI_History.csv
+task2 db/
+.vscode/
+.env
+'@ | Set-Content -Path ".gitignore"
