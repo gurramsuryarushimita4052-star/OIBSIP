@@ -2,7 +2,7 @@
 
 Welcome to my GitHub repository for the **Oasis Infobyte AICTE Student Internship Program – January 2027**.
 
-This repository contains my Python programming internship projects, demonstrating practical implementation of Python, GUI development, database management, automation, and data visualization.
+This repository contains my Python programming internship projects, demonstrating practical implementation of Python, GUI development, database management, automation, data visualization, and security-focused programming.
 
 ## 👩‍💻 Intern Details
 
@@ -44,14 +44,33 @@ A graphical BMI Calculator application developed using Python.
 
 **Technologies:** Python, CustomTkinter, SQLite, Matplotlib, Pillow.
 
+### Task 3 – Advanced Random Password Generator
+
+**Folder:** `Python-Task3-PasswordGenerator`
+
+A graphical password generator developed using Python and Tkinter to generate secure random passwords with customizable options.
+
+**Features:**
+- Generate random passwords with customizable lengths (8–64 characters).
+- Include uppercase letters, lowercase letters, numbers, and special symbols.
+- Exclude ambiguous characters.
+- Display password strength indicators.
+- Copy generated passwords to the clipboard.
+- Maintain a history of the five most recently generated passwords.
+
+**Technologies:** Python, Tkinter, Secrets, String, Random.
+
 ## 🛠️ Technologies Used
 
 - Python
+- Tkinter
 - CustomTkinter
 - SQLite
 - Matplotlib
+- Pillow
 - Speech Recognition
 - Text-to-Speech
+- Secrets Module
 - Git and GitHub
 
 ## 📁 Repository Structure
@@ -73,6 +92,14 @@ OIBSIP/
 │   ├── README.md
 │   └── screenshots/
 │
+├── Python-Task3-PasswordGenerator/
+│   ├── main.py
+│   ├── README.md
+│   └── screenshots/
+│       ├── 01_password_generator.png
+│       ├── 02_password_options.png
+│       └── 03_password_history.png
+│
 ├── .gitignore
 └── README.md
 ```
@@ -86,13 +113,15 @@ Through these projects, I gained practical experience in:
 - Database integration and management.
 - Speech recognition and voice interaction.
 - Data visualization and CSV operations.
+- Secure random password generation.
+- Python modules and standard libraries.
 - Project documentation and GitHub version control.
 
 ## 👩‍💻 Author
 
 **Gurram Surya Rushimita**
 
-GitHub: [@gurramsuryarushimita4052-star](https://github.com/gurramsuryarushimita4052-star)
+GitHub: https://github.com/gurramsuryarushimita4052-star
 
 ---
 
